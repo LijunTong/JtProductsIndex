@@ -3,7 +3,7 @@ import { glob } from 'astro/loaders'
 import { z } from 'astro/zod'
 
 /**
- * 一个项目一份 JSON，文件名就是 slug（/work-station/ 之类）。
+ * 一个项目一份 JSON，文件名就是 slug（/something/ 之类）。
  * 截图只写文件名，路径由 src/data/products.ts 里的 import.meta.glob 解析；
  * 写了不存在的文件名会在构建时直接报错。
  */

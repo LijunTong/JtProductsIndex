@@ -5,94 +5,114 @@
   "kind": "desktop",
   "status": "available",
   "year": 2026,
-  "tagline": "天气、待办、日程、邮件和专注计时，装进一个窗口。",
-  "readme": "Windows 桌面的天气、待办、日程、邮件聚合器",
-  "summary": "Windows 桌面上的日常面板。左侧切换天气、日程、待办、番茄钟、信息流和邮件，右侧始终是今天最该看的东西。数据落在本机 SQLite，账号只在你配置邮箱时出现。",
+  "tagline": "天气、待办、项目看板、日程、专注与邮件，装进一个本机窗口。",
+  "readme": "Windows 桌面的本地效率面板：待办 / 项目看板 / 日程 / 专注 / 信息流 / 邮件",
+  "summary": "Windows 桌面的本地效率面板：首页 8 张卡片汇总天气、日程、待办、项目、专注、信息流、邮件与通知；待办有四象限、项目有四列看板，报告、全局搜索与通知中心都在同一个窗口，数据写进本机 SQLite。",
   "platforms": [
     "Windows 10/11"
   ],
-  "version": "1.0.3",
+  "version": "2.0.0",
   "repo": "https://github.com/LijunTong/Something",
   "releases": "https://github.com/LijunTong/Something/releases/latest",
   "metrics": [
     {
-      "value": "5",
-      "label": "个日常模块：天气、日程、待办、专注、信息流"
+      "value": "8",
+      "label": "张仪表盘卡片：天气、日程、待办、项目、专注、信息流、邮件与通知"
+    },
+    {
+      "value": "4",
+      "label": "列项目看板：待办、进行中、已阻塞、已完成"
     },
     {
       "value": "本机",
-      "label": "SQLite 保存待办、日程与邮件缓存"
-    },
-    {
-      "value": "MCP",
-      "label": "本机 Agent 可把计划写成待办"
+      "label": "SQLite 单文件保存数据，支持加密备份"
     }
   ],
   "features": [
     {
-      "title": "天气",
-      "body": "多城市切换、当前体感与湿度风速，再往后是未来几小时的逐时预报；结果缓存在本地。"
+      "title": "仪表盘",
+      "body": "8 张卡片汇总天气、日程、待办、项目、专注、信息流、邮件与通知；可拖动排序、隐藏，也能钉成桌面小窗。",
+      "tag": "首页"
     },
     {
-      "title": "今日待办",
-      "body": "按截止时间排开今天的任务，标出优先级与逾期项；完成一项就少一项，数字当场更新。"
+      "title": "待办",
+      "body": "列表与四象限两种视图：按「重要 × 紧急」把卡片拖到另一格即刻改优先级，支持智能清单、子任务、标签与批量操作。"
     },
     {
-      "title": "日程时间轴",
-      "body": "把当天的会议与约定按时间轴列出，每条可设提前提醒，到点由通知提醒你。"
+      "title": "项目看板",
+      "body": "待办、进行中、已阻塞、已完成四列拖拽；项目任务可一键转成待办或日程，两处共享同一条记录。",
+      "tag": "核心"
     },
     {
-      "title": "邮件收件箱",
-      "body": "通过 IMAP 读取收件箱，按文件夹浏览、搜索并阅读正文；邮件缓存在本机，不经过第三方。"
+      "title": "日程",
+      "body": "月视图看整月节奏，右侧是当日清单；支持分组、提醒、重复与导出 ICS，待办和日程可以互转。"
     },
     {
-      "title": "番茄钟与信息流",
-      "body": "25 分钟专注计时配当日目标，旁边是订阅的信息流，工作间隙顺手扫一眼。"
+      "title": "番茄钟与报告",
+      "body": "25 / 5 / 15 状态机可关联待办，今日与本周专注一眼可见；日报、周报、月报自动汇总并导出 Markdown。"
     },
     {
-      "title": "Agent 接入（MCP）",
-      "body": "开启后在本机 127.0.0.1 提供 MCP 服务，AI 助手可以把一份项目计划直接写成清单和子任务。",
+      "title": "信息流",
+      "body": "RSS / Atom 三栏阅读器：分组订阅、OPML 导入导出、收藏与稍后读，正文可补全并离线保留。"
+    },
+    {
+      "title": "邮件",
+      "body": "多账户 IMAP 统一收件箱，按文件夹浏览；HTML 正文在沙箱里渲染，可标星、删除或直接转成待办。"
+    },
+    {
+      "title": "通知、搜索与 Agent",
+      "body": "各模块提醒收进通知中心并弹系统通知；Ctrl+K 搜索命令、待办、项目与邮件；本机 MCP 服务让 Agent 把计划写成待办。",
       "tag": "进阶"
     }
   ],
   "shots": [
     {
-      "file": "dashboard.png",
-      "alt": "几件事仪表盘：左侧导航，右侧依次是天气卡片、今日日程、今日待办和番茄钟。",
+      "file": "01-home.png",
+      "alt": "几件事仪表盘：左侧导航，右侧 8 张卡片——天气、今日待办、邮件、通知、番茄钟、项目进度、今日日程与信息流。",
       "caption": "仪表盘：一屏看完今天"
     },
     {
-      "file": "weather.png",
-      "alt": "几件事的天气页：城市标签、当前温度与天气图标、湿度风速降水，下方是逐时预报。",
-      "caption": "天气：多城市与逐时预报"
+      "file": "04-todo-quad.png",
+      "alt": "待办页四象限视图：紧急且重要、重要不紧急、紧急不重要、不紧急不重要四格，左侧是智能清单与自定义清单。",
+      "caption": "待办：列表与四象限"
     },
     {
-      "file": "todo.png",
-      "alt": "几件事的待办页：任务带着截止时间和优先级标签，可直接勾选完成。",
-      "caption": "待办：截止时间与优先级"
+      "file": "05-projects.png",
+      "alt": "项目页看板视图：待办、进行中、已阻塞、已完成四列任务卡，卡片上带「已转待办」「已转日程」标记。",
+      "caption": "项目：四列看板与进度"
     },
     {
-      "file": "schedule.png",
-      "alt": "几件事的日程页：按时间轴排列当天的日程，每条显示时间、时长与提前提醒。",
-      "caption": "日程：时间轴与提前提醒"
+      "file": "03-schedule.png",
+      "alt": "日程页月视图：2026 年 11 月的 7 列网格，右侧是我的日历分组与当日日程面板。",
+      "caption": "日程：月视图与当日清单"
     },
     {
-      "file": "mail.png",
-      "alt": "几件事的邮件页：左侧统一收件箱与文件夹，右侧邮件列表显示发件人、主题与摘要。",
+      "file": "06-pomodoro.png",
+      "alt": "番茄钟页：25 分钟专注圆环、关联任务与今日统计，下方是本周专注柱状图。",
+      "caption": "番茄钟：专注计时与统计"
+    },
+    {
+      "file": "08-feed.png",
+      "alt": "信息流页三栏布局：左侧分组与订阅源，中间文章列表，右侧正文阅读器。",
+      "caption": "信息流：RSS / Atom 三栏阅读"
+    },
+    {
+      "file": "09-mail.png",
+      "alt": "邮件页：左侧文件夹与未读数，右侧邮件列表显示发件人、主题与时间。",
       "caption": "邮件：本机 IMAP 收件箱"
     },
     {
-      "file": "mcp.png",
-      "alt": "几件事的设置页 Agent 接入面板：MCP 服务开关、本机端口 3939、访问令牌与客户端配置片段。",
-      "caption": "MCP：把计划写成待办"
+      "file": "14-mcp.png",
+      "alt": "设置页 Agent 接入面板：MCP 服务开关、本机端口 3927、访问令牌与客户端配置片段。",
+      "caption": "Agent：把计划写成待办"
     }
   ],
   "stack": [
     {
       "label": "运行时",
       "items": [
-        "Electron",
-        "Node.js"
+        "Tauri 2",
+        "Rust"
       ]
     },
     {
@@ -105,21 +125,28 @@
     {
       "label": "存储",
       "items": [
-        "SQLite（better-sqlite3）"
+        "SQLite（WAL）"
       ]
     }
   ],
   "downloads": [
     {
-      "file": "Something-Setup-1.0.3.exe",
-      "size": "约 99 MB",
-      "label": "Windows 安装包",
+      "file": "Something_2.0.0_x64-setup.exe",
+      "size": "约 5.3 MB",
+      "label": "Windows 安装包（NSIS）",
+      "href": "https://github.com/LijunTong/Something/releases/latest"
+    },
+    {
+      "file": "something.exe",
+      "size": "约 7.6 MB",
+      "label": "Windows 便携版",
       "href": "https://github.com/LijunTong/Something/releases/latest"
     }
   ],
   "requirements": [
-    "Windows 10/11",
-    "邮件功能需要你自己的 IMAP 账号（可选）"
+    "Windows 10 1809 及以上 / Windows 11",
+    "需要 WebView2 运行时（Win11 已内置，安装包会补齐）",
+    "邮件与天气需要填自己的 IMAP 账号和和风天气凭据（都可选）"
   ],
-  "dataNote": "待办、日程、邮件缓存都存在本机 SQLite；卸载时默认保留数据目录，重装后可以直接接着用。"
+  "dataNote": "数据存在 %APPDATA%\\Something：toolkit.db（SQLite，WAL 模式）、logs/、exports/ 与 backups/。没有云端同步，备份可选用 AES-256-GCM 加密；卸载默认保留数据目录。"
 }

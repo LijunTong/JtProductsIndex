@@ -24,7 +24,7 @@ Visitors compare projects, inspect screenshots, check supported platforms and da
 
 ## Capabilities and Constraints
 
-- Current projects are Work Station and Something, both desktop applications.
+- Current projects are Something (desktop), Git Branch Tool (DSH plugin), and Publish Tools (web app).
 - Content is sourced from `src/data/products.ts`; releases and source links point to GitHub.
 - Future entries may be desktop apps, web apps, mobile apps, libraries, or experiments.
 - Each project needs a consistent name, one-line description, type, status, year, and primary entry point.

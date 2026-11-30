@@ -1,10 +1,9 @@
 # JT 出品 · 产品与研究索引
 
 <!-- AUTO:projects -->
-当前收录 4 个本地优先项目（2 个桌面应用、1 个插件、1 个网页应用），纯静态、零后端，构建产物直接发布到 GitHub Pages。页面结构不绑定桌面端，后续可以继续加入 Web、移动端、开源库和实验项目。
+当前收录 3 个本地优先项目（1 个桌面应用、1 个插件、1 个网页应用），纯静态、零后端，构建产物直接发布到 GitHub Pages。页面结构不绑定桌面端，后续可以继续加入 Web、移动端、开源库和实验项目。
 
-- 工作台（Work Station）· 桌面应用 · v1.0.2 — 跨平台桌面任务 / 项目管理器
-- 几件事（Something）· 桌面应用 · v1.0.3 — Windows 桌面的天气、待办、日程、邮件聚合器
+- 几件事（Something）· 桌面应用 · v2.0.0 — Windows 桌面的本地效率面板：待办 / 项目看板 / 日程 / 专注 / 信息流 / 邮件
 - 分支切换（Git Branch）· 插件 · v1.0.0 — 给 DeepSeek Harness 的分支控件插件
 - 发布台（Publish Tools）· 网页应用 · v0.1.0 — 本地发布台：打包一次，发到 DSH 插件市场 / npm / GitHub Release
 <!-- /AUTO:projects -->
@@ -42,7 +41,7 @@ Node ≥ 22。
 ```text
 src/
   content.config.ts        # 内容集合 + Zod schema（字段校验、交叉校验都在这里）
-  content/projects/        # 一个项目一份 JSON，文件名就是 slug（/work-station/ 之类）
+  content/projects/        # 一个项目一份 JSON，文件名就是 slug（/something/ 之类）
   data/products.ts         # 适配器：读集合、解析截图、排序；页面只从这里拿 products
   lib/product.ts           # 类型、形态/状态标签、describeIndex、截图解析与报错
   pages/index.astro        # 首页

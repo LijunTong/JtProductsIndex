@@ -181,7 +181,7 @@ The palette is restrained at the site level and product-led inside artifacts.
 
 ### Secondary
 
-- **Work Station Violet** (`#6556d9`): Work Station preview chrome, project links, and data markers.
+- **Project Violet** (`#6556d9`): Project preview chrome, project links, and data markers.
 - **Something Teal** (`#0e7657`): Something preview chrome, project links, and data markers.
 - **Published Green** (`#137a57`): Status labels only. It is not a competing brand color.
 - **Terminal Navy** (`#1b222b`): Code preview chrome and terminal fields.

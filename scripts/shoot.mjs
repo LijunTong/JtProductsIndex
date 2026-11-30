@@ -3,7 +3,7 @@
  * 全站截图：构建 → 起一个临时静态服务 → 用 Chrome DevTools Protocol 逐路由出图。
  *
  *   npm run shots              # 1440 + 390，深色；首页额外出浅色
- *   npm run shots -- --only work-station
+ *   npm run shots -- --only something
  *   npm run shots -- --themes dark        # 不额外出浅色
  *
  * 产出：.impeccable/shots/<YYYYMMDD-HHmm>/<route>-<width>.png
